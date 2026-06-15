@@ -1,0 +1,40 @@
+[project]
+name = "vibe-cheating-sheet"
+version = "0.2.0"
+description = "Render Markdown notes into tight 2-page A4 landscape cheat-sheet PDFs via Typst."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Vibe Cheat Sheet Contributors"},
+]
+keywords = ["cheat-sheet", "typst", "markdown", "pdf", "study-notes"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education",
+    "Topic :: Text Processing :: Markup",
+]
+
+dependencies = [
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "PyMuPDF>=1.23.0",
+]
+
+[project.optional-dependencies]
+vision = ["openai>=1.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+vibe-cheat = "harness.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/vibe-cheat-sheet/vibe-cheating-sheet"
+Repository = "https://github.com/vibe-cheat-sheet/vibe-cheating-sheet"
+Issues = "https://github.com/vibe-cheat-sheet/vibe-cheating-sheet/issues"

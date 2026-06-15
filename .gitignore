@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Test caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Output artifacts (examples may keep small demo outputs, but ignore large/rendered files)
+*.pdf
+*.png
+*.typ
+*.review_request.json
+*.review_response.json
+
+# Keep the rendered marketing example outputs and its figures for demonstration
+!examples/marketing_quantitative_cheat_sheet/
+!examples/marketing_quantitative_cheat_sheet/**
+
+# Fonts - never redistribute font files
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+
+# Course materials / copyrighted content
+*.pptx
+*.ppt
+*.key
